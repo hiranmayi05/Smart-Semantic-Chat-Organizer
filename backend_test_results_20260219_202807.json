@@ -1,0 +1,53 @@
+{
+  "summary": {
+    "total_tests": 6,
+    "passed": 6,
+    "failed": 0,
+    "success_rate": "100.0%"
+  },
+  "results": [
+    {
+      "test": "API Root Endpoint",
+      "status": true,
+      "details": "Status: 200, Response: {'message': 'Chat Organizer API'}",
+      "error": null,
+      "timestamp": "2026-02-19T20:28:06.608852"
+    },
+    {
+      "test": "Organize - Empty Input",
+      "status": true,
+      "details": "Status: 400, Error: No valid messages found in conversation",
+      "error": null,
+      "timestamp": "2026-02-19T20:28:06.834924"
+    },
+    {
+      "test": "Organize - Keyword Mode",
+      "status": true,
+      "details": "Status: 200, Blocks: 4, Method: Keyword Matching",
+      "error": null,
+      "timestamp": "2026-02-19T20:28:07.010618"
+    },
+    {
+      "test": "Organize - AI Mode",
+      "status": true,
+      "details": "Status: 200, Blocks: 3, Method: AI-Powered (OpenAI GPT-4o)",
+      "error": null,
+      "timestamp": "2026-02-19T20:28:07.322739"
+    },
+    {
+      "test": "Organize - Response Structure",
+      "status": true,
+      "details": "Has blocks: True, Has method: True, Blocks valid: True",
+      "error": null,
+      "timestamp": "2026-02-19T20:28:07.468007"
+    },
+    {
+      "test": "Status Endpoints",
+      "status": true,
+      "details": "POST status: 200, GET status: 200",
+      "error": null,
+      "timestamp": "2026-02-19T20:28:07.735689"
+    }
+  ],
+  "timestamp": "2026-02-19T20:28:07.737267"
+}
